@@ -8,7 +8,8 @@
 * [3. Usuario de Termux e IP del móvil](#3-usuario-de-termux-e-ip-del-móvil-)
 * [4. Activación del servicio SSH en Termux](#4-activa-el-servicio-ssh-en-termux-️)
 * [5. Conexión a Termux desde un ordenador con Linux](#5-conexión-a-termux-desde-un-ordenador-con-linux-)
-* [6. Referencias](#6-referencias)
+* [6. Usar _rsync_ para copiar archivos del movil al ordenador vía SSH](#6-usar-rsync-para-copiar-archivos-del-movil-al-ordenador-vía-ssh)
+* [7. Referencias](#7-referencias)
 
 ---
 
@@ -142,7 +143,15 @@ La primera vez que te conectes, aparecerá un mensaje preguntando si confías en
 
 Para cerrar la conexión en cualquier momento, simplemente escribe `exit` y pulsa **Enter**.
 
-## 6. Referencias
+---
+
+## 6. Usar _rsync_ para copiar archivos del movil al ordenador vía SSH
+
+Una vez instalado, Termux nos permite usar su consola para copiar archivos existentes en nuestro teléfono móvil a nuestro ordenador vía SSH. Para ello podemos utilizar el programa **rsync**.
+
+---
+
+## 7. Referencias
 
  * [Termux en _Google Play_](https://play.google.com/store/apps/details?id=com.termux)
  * [Página de la _Wikipedia_](https://es.wikipedia.org/wiki/Termux) en español de **Termux**

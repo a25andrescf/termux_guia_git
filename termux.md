@@ -149,6 +149,23 @@ Para cerrar la conexión en cualquier momento, simplemente escribe `exit` y puls
 
 Una vez instalado, Termux nos permite usar su consola para copiar archivos existentes en nuestro teléfono móvil a nuestro ordenador vía SSH. Para ello podemos utilizar el programa **rsync**.
 
+1. Instalación de **rsync** y preparación del móvil
+
+* Preparación de móvil
+
+Primero tenemos que conceder a **Termux** permiso para acceder al almacenammiento de android. Para ello vamos a ejecutar el comando `termux-setup-storage`y vamos a aceptar el mensaje que nos aparece en pantalla. A continuación tendremos acceso al directorio **~/storage**. Este contiene enlaces simbólicos a diferentes carpetas del usuario que existen en el almacenamiento interno del teléfono.
+
+* Instalación de **rsync**
+
+Para instalar **rsync** solo debemos introducir el comando `pkg install rsync`. Una vez termine la instalación podemos comprobar que todo ha ido bien con el comando `rsync --version`.
+
+2. Uso de **rsync** para copiar una carpeta del móvil a un ordenador.
+El comando base sería el siguiente:
+
+```bash
+rsync [OPCIONES] ~/storage/carpeta/origen/ usuario_termux@IP_móvil:/ruta/destino/ordenador/
+```
+
 ---
 
 ## 7. Referencias

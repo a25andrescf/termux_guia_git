@@ -166,6 +166,10 @@ El comando base sería el siguiente:
 rsync [OPCIONES] ~/storage/carpeta/origen/ usuario_termux@IP_móvil:/ruta/destino/ordenador/
 ```
 
+💡 **CONSEJO**: **Termux** por defecto apenas trae programas instalados. Es importante instalar **mandoc** para poder consultar, al igual que haríamos en la terminal del ordenador, los diferentes manuales de los programas. Para instalar **mandoc** tenemos que ejecutar el comando `pkg install mandoc`. A continuación podríamos consultar el manual de **rsync** ejecutando el comando `man rsync`.
+
+⚠️ **IMPORTANTE**: Es necesario actualizar los repositorios y los programas ya instalados antes de la instalación de cualquier componente nuevo en **Termux** (al igual que haríamos en nueso sistema operativo linux). Para ello deberíamos ejecutar antes de cualquiera de las instrucciones de este apartado 6 el comando `pkg update && pkg upgrade` y proceder a la actualización del sistema y programas.
+
 ---
 
 ## 7. Referencias

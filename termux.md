@@ -186,3 +186,7 @@ rsync [OPCIONES] ~/storage/carpeta/origen/ usuario_termux@IP_móvil:/ruta/destin
  Esta documentación se ha elaborado utilizando Markdown.
 
  El control de versiones se realiza mediante Git y el repositorio remoto se encuentra alojado en GitHub.
+
+ ## Próximas mejoras
+
+ Como instalar y usar **Nmap** en **Termux**

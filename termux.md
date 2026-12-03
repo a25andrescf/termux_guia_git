@@ -178,3 +178,11 @@ rsync [OPCIONES] ~/storage/carpeta/origen/ usuario_termux@IP_móvil:/ruta/destin
  * [Página de la _Wikipedia_](https://es.wikipedia.org/wiki/Termux) en español de **Termux**
  * [Página en _GitHub_](https://github.com/termux/termux-app) de **Termux**
  * [Guía para principiantes](https://dev.to/rhythmusbyte/termux-a-beginners-guide-1o30) de **Termux** en inglés
+
+---
+
+ ## Información del Proyecto
+
+ Esta documentación se ha elaborado utilizando Markdown.
+
+ El control de versiones se realiza mediante Git y el repositorio remoto se encuentra alojado en GitHub.

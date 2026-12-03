@@ -190,3 +190,11 @@ rsync [OPCIONES] ~/storage/carpeta/origen/ usuario_termux@IP_móvil:/ruta/destin
  ## Próximas mejoras
 
  Como instalar y usar **Nmap** en **Termux**
+
+ ## Recomendaciones de seguridad
+
+ 1. Cuando establezcas la contraseña del servicio SSH asegúrate de que es una contraseña robusta: que tenga una longitud mínima de 14 caracteres y que combine mayúsculas, minúsculas, números y caracteres especials.
+
+ 2. Nunca anotes tus contraseñas, tu usuario o tu IP en algún sitio público ya que podrías estar convirtiendo tu terminal en un equipo sujeto a amenazas.
+
+ 3. Cuando termines de usar el servicio SSH en tu teléfono recuerda cerrar la sesión o salir de **Termux** para mayor seguridad.
